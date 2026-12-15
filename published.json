@@ -115,6 +115,21 @@
       "sha256": "9cb52fa309d775c9ac7e1512e4aa4799a4a883cc83a664841795cfcdf9d42949",
       "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.0/coilbase-core-0.2.0.pom"
     },
+    "xyz/pvrlabs/coilbase-core/0.2.1/coilbase-core-0.2.1-sources.jar": {
+      "publishedAt": "2026-12-15T23:10:12.397894+00:00",
+      "sha256": "35cfa59fc95495b295fe555553ab2e0d86e2b2229aa6b7b6d46d47db2f551dc7",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-core-0.2.1-sources.jar"
+    },
+    "xyz/pvrlabs/coilbase-core/0.2.1/coilbase-core-0.2.1.jar": {
+      "publishedAt": "2026-12-15T23:10:12.400367+00:00",
+      "sha256": "584cd9976d101a01d16e4d7e83c5d4c1b7c2714b0f00158ae44a33d2c0615690",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-core-0.2.1.jar"
+    },
+    "xyz/pvrlabs/coilbase-core/0.2.1/coilbase-core-0.2.1.pom": {
+      "publishedAt": "2026-12-15T23:10:12.402917+00:00",
+      "sha256": "5719a21337d6a98a3158a79b2e99a326c2a53bcfd196b5fa246d965ce72a65e9",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-core-0.2.1.pom"
+    },
     "xyz/pvrlabs/coilbase-jex/0.1.0-preview1/coilbase-jex-0.1.0-preview1-sources.jar": {
       "publishedAt": "2026-11-05T23:12:07.875074+00:00",
       "sha256": "c71c25e388a0b5fadc671891498f2ec4fd99cbcf8864402f24d307dd15146a24",
@@ -220,6 +235,21 @@
       "sha256": "664f7866b4f60bf7a281140f07450552c91d8378525d86dd1470a9aa0ae203e8",
       "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.0/coilbase-jex-0.2.0.pom"
     },
+    "xyz/pvrlabs/coilbase-jex/0.2.1/coilbase-jex-0.2.1-sources.jar": {
+      "publishedAt": "2026-12-15T23:10:12.405596+00:00",
+      "sha256": "30933cd39e325ccbb242de2d5ba6a33610d2f2fa2f798710f159cc8b6dbf0aa2",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-jex-0.2.1-sources.jar"
+    },
+    "xyz/pvrlabs/coilbase-jex/0.2.1/coilbase-jex-0.2.1.jar": {
+      "publishedAt": "2026-12-15T23:10:12.408145+00:00",
+      "sha256": "52ec338507a606e99e4cc6a8253b47cf37310d96ccc734b8a018ab3918831db2",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-jex-0.2.1.jar"
+    },
+    "xyz/pvrlabs/coilbase-jex/0.2.1/coilbase-jex-0.2.1.pom": {
+      "publishedAt": "2026-12-15T23:10:12.409933+00:00",
+      "sha256": "77f295b3520719205fe590ef35c15c2395abc1bacb8e7b2134cc835f54c79670",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-jex-0.2.1.pom"
+    },
     "xyz/pvrlabs/coilbase-parent/0.1.0-preview1/coilbase-parent-0.1.0-preview1.pom": {
       "publishedAt": "2026-11-05T23:12:07.881269+00:00",
       "sha256": "6bed3f8bdaeb600b3951b0e5c3e277794fcf11812afaf94ad0c2f50a790055ba",
@@ -254,6 +284,11 @@
       "publishedAt": "2026-12-12T23:45:22.809763+00:00",
       "sha256": "6ea8edd548135424207cec0cbda7f7071b2349fc495fb5e83b7a025625fcadbf",
       "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.0/coilbase-parent-0.2.0.pom"
+    },
+    "xyz/pvrlabs/coilbase-parent/0.2.1/coilbase-parent-0.2.1.pom": {
+      "publishedAt": "2026-12-15T23:10:12.412021+00:00",
+      "sha256": "f3df184f305178069a68aaa44a9b674b9bc4a4eaa722be4770bd26d6f61b821d",
+      "source": "https://github.com/PVRLabs/coilbase/releases/download/0.2.1/coilbase-parent-0.2.1.pom"
     }
   },
   "schemaVersion": 1
